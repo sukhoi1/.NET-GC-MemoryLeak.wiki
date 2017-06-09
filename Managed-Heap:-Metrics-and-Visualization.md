@@ -18,9 +18,11 @@ Windows:
 
 Advanced:
 * .NET Memory Profiler
+     * Loop function call (put a breakpoint in the beginning of process);
+     * Create two snapshots in the start break point (10-20 cycles between snapshots);
+     * Apply filter to check leaks not in system dlls, but in the native application dlls;
 * RedGate: ANTS Memory Profiler
 * R#: DotMemory
 * VS Professional: Profiling Tools;
+    * Disadvantage: has no dynamic information when GC occurs and no memory consumption graphics;
 * VS Ultimate: Profiling Tools;
-
-### 
