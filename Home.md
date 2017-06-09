@@ -1,6 +1,8 @@
 ### Tools
 Basic:
-* PerfView
+* PerfView 
+     * Intro (PerfView / VS Profiling / WPR-WPA relation is explained): https://channel9.msdn.com/posts/Vance-Morrison-Performance-and-PerfView
+     * Tutorials: https://channel9.msdn.com/Series/PerfView-Tutorial
 * SOS.dll
 
 Windows:
