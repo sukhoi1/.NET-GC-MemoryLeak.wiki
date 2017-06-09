@@ -14,4 +14,6 @@
 * RAM
 * HDD
 * Network
+
+### Computer Architecture Related
 * Virtual Memory: https://stackoverflow.com/questions/22290347/understanding-virtual-address-virtual-memory-and-paging
